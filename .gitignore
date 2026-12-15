@@ -1,0 +1,15 @@
+# secrets and generated data
+hmi/tokens.txt
+hmi/jjk_hmi.db
+hmi/reports/
+hmi/role_test_results.*
+__pycache__/
+*.pyc
+venv/
+.venv/
+# MATLAB / Simulink
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mexw64
